@@ -1,0 +1,58 @@
+[
+  {
+    "id": 1,
+    "nome": "Notebook Dell",
+    "preco": 3500.00,
+    "descricao": "Notebook de alto desempenho com processador i7",
+    "estoque": 5,
+    "categoria": "Eletrônicos"
+  },
+  {
+    "id": 2,
+    "nome": "Mouse Wireless",
+    "preco": 89.90,
+    "descricao": "Mouse sem fio com bateria de longa duração",
+    "estoque": 20,
+    "categoria": "Eletrônicos"
+  },
+  {
+    "id": 3,
+    "nome": "Teclado Mecânico",
+    "preco": 450.00,
+    "descricao": "Teclado mecânico RGB com switches cherry",
+    "estoque": 10,
+    "categoria": "Eletrônicos"
+  },
+  {
+    "id": 4,
+    "nome": "Clean Code",
+    "preco": 95.00,
+    "descricao": "Livro sobre boas práticas de programação",
+    "estoque": 15,
+    "categoria": "Livros"
+  },
+  {
+    "id": 5,
+    "nome": "O Programador Pragmático",
+    "preco": 85.00,
+    "descricao": "Guia essencial para programadores profissionais",
+    "estoque": 12,
+    "categoria": "Livros"
+  },
+  {
+    "id": 6,
+    "nome": "Camiseta Básica",
+    "preco": 49.90,
+    "descricao": "Camiseta de algodão básica",
+    "estoque": 50,
+    "categoria": "Roupas"
+  },
+  {
+    "id": 7,
+    "nome": "Calça Jeans",
+    "preco": 129.90,
+    "descricao": "Calça jeans azul escuro",
+    "estoque": 30,
+    "categoria": "Roupas"
+  }
+]
